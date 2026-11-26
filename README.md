@@ -240,8 +240,8 @@ Portfolio: [https://rayarohith.github.io/]
 #Co-Author
 Marc Juraez
 Supervisor, School of Informatics
-https://mjuarezm.github.io/
-University ofo Edinburgh
+https://mjuarez.github.io/
+University of Edinburgh
 
 ---
 
